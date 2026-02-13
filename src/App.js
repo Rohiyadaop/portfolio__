@@ -34,12 +34,13 @@ function App() {
     const video1 = document.getElementById('projectVideo1');
     const video2 = document.getElementById('projectVideo2');
     const video3 = document.getElementById('projectVideo3');
+    const video4 = document.getElementById('projectVideo4');
     const sideBar = document.querySelector('.sidebar');
     const menu = document.querySelector('.menu-icon');
     const closeIcon = document.querySelector('.close-icon');
     const hoverSign = document.querySelector('.hover-sign');
 
-    const videoList = [video1, video2, video3];
+    const videoList = [video1, video2, video3, video4];
 
     videoList.forEach((video) => {
       if (video) {
@@ -204,20 +205,19 @@ function App() {
             </div>
           </div>
         </section>
-
+        {/* -------------------------------------------------------  */}
         <section className="my-project" id="projects">
           <h1 className="section-title autoDisplay">My Projects 👨‍💻</h1>
+
           <div className="project-card">
             <div className="project-vidbox autoBlur">
               <video loop id="projectVideo1" src="videos/project1.mp4"></video>
               <div className="hover-sign"></div>
             </div>
             <div className="project-info fadein-left">
-              <h1>Animated <span className="gradient">Gaming</span> Website</h1>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta ipsam excepturi ex in
-                corrupti
-                similique dolor nam, suscipit, odio soluta at recusandae nulla, id fugiat!</p>
-              <button><i className='bx bx-link-external'></i> Website</button>
+              <h1>AI Health <span className="gradient">Chat Assistant</span></h1>
+              <p>An intelligent AI-powered healthcare chat assistant that provides medical guidance using OpenAI’s GPT API with context-aware conversation and real-time interaction using WebSockets.</p>
+              <button onClick={() => window.open("https://medical-ai-agent-ruddy.vercel.app/", "_blank")}><i className='bx bx-link-external'></i> Website</button>
             </div>
           </div>
 
@@ -226,9 +226,8 @@ function App() {
               <video loop id="projectVideo2" src="videos/project2.mp4"></video>
             </div>
             <div className="project-info fadein-left">
-              <h1> Modern <span className="gradient">Portfolio</span> Website </h1>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam modi voluptates assumenda omnis
-                impedit ipsa veritatis soluta earum minima consequatur.</p>
+              <h1> Titan <span className="gradient">Voice Assistant</span> </h1>
+              <p>A Python-based intelligent desktop voice assistant capable of executing local commands and engaging in AI-based conversations using Generative AI (Gemini integration).</p>
               <button><i className='bx bx-link-external'></i> Website</button>
             </div>
           </div>
@@ -237,19 +236,25 @@ function App() {
             <div className="project-vidbox autoBlur">
               <video loop id="projectVideo3" src="videos/project3.mp4"></video>
             </div>
-
             <div className="project-info fadein-left">
-              <h1>Movie <span className="gradient">Landing</span> Page</h1>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores numquam saepe itaque
-                sapiente
-                odit neque necessitatibus explicabo hic laudantium ipsam nesciunt ducimus, cumque ratione
-                esse.
-              </p>
+              <h1>Smart <span className="gradient">Indoor Farm</span></h1>
+              <p>A smart greenhouse automation system designed to monitor and control environmental conditions such as temperature and humidity using sensor data processing and decision logic.</p>
+              <button><i className='bx bx-link-external'></i> Website</button>
+            </div>
+          </div>
+
+          <div className="project-card">
+            <div className="project-vidbox autoBlur">
+              <video loop id="projectVideo4" src="videos/galaxy.mp4"></video>
+            </div>
+            <div className="project-info fadein-left">
+              <h1>Minimal <span className="gradient">Portfolio</span></h1>
+              <p>A responsible and minimal portfolio website built with Next.js, React, and Tailwind CSS, featuring a clean UI and SEO optimization.</p>
               <button><i className='bx bx-link-external'></i> Website</button>
             </div>
           </div>
         </section>
-
+        {/* -------------------------------------------------------  */}
         <section className="skills-section" id="skills">
 
           <h1 className="section-title autoDisplay">
@@ -294,8 +299,8 @@ function App() {
           <h1 className="section-title autoDisplay">Let's talk😊</h1>
 
           <div className="social-box autoBlur">
-            <a href="#"><i className='bx bxs-phone'></i> +91 9532593289</a>
-            <a href="t.me/Rohit9584"><i className='bx bxl-telegram'></i> Contact on telegram</a>
+            <a href="tel:+919532593289"><i className='bx bxs-phone'></i> +91 9532593289</a>
+            <a href="https://t.me/Rohit9584"><i className='bx bxl-telegram'></i> Contact on telegram</a>
             <a
               href="https://www.linkedin.com/in/rohit-yadav-11778028a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i
                 className='bx bxl-linkedin-square'></i> Contact on linkedin</a>
